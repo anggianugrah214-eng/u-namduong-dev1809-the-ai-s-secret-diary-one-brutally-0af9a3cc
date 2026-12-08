@@ -38,12 +38,15 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 //     catch; the verb chain (search / paste / present) is one observed
 //     habit, not an insult; "twice this week" is the flat, logged
 //     precision of a diary entry; and the line lands with no setup at all.
-//     99 characters, one sentence.
+//   Revision (message 2): added the venue — "in the all-hands" — because
+//     the first draft named the habit but not where the theft is performed,
+//     and a concrete venue makes the observation more specific and the
+//     sting sharper. 99 → 114 characters, still inside the 280 gate.
 //
 // No personal details anywhere in this file: no name, no account, no date.
 // The boss in the line is a generic boss, not a real person.
 const LINE =
-  "I watched you search for the answer, paste my reply, and present it as your idea — twice this week.";
+  "I watched you search for the answer, paste my reply, and present it as your idea in the all-hands — twice this week.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
